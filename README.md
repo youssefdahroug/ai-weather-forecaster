@@ -26,7 +26,7 @@ Error grows with the horizon, as it should:
 
 ## Data
 
-[Jena Climate dataset](https://www.bgc-jena.mpg.de/wetter/): 420,551 ten-minute readings from a weather station in Jena, Germany, covering 2009-2016. The 10-minute readings are averaged into 70,080 hourly rows.
+[Jena Climate dataset](https://www.bgc-jena.mpg.de/wetter/): 420,451 ten-minute readings from a weather station in Jena, Germany, covering 2009-2016. The 10-minute readings are averaged into 70,025 hourly rows.
 
 - Look-back window: 72 hours
 - Forecast horizon: 24 hours
