@@ -1,0 +1,126 @@
+{
+  "data": {
+    "in_hours": 72,
+    "out_hours": 24,
+    "stride": 2,
+    "features": [
+      "T (degC)",
+      "Tdew (degC)",
+      "rh (%)",
+      "p (mbar)",
+      "wv (m/s)",
+      "VPdef (mbar)",
+      "sh (g/kg)",
+      "sin_hour",
+      "cos_hour",
+      "sin_doy",
+      "cos_doy"
+    ],
+    "n_windows": 70025,
+    "n_train": 21876,
+    "n_val": 8745,
+    "n_test": 4344,
+    "t_mean": 8.894,
+    "t_std": 8.713,
+    "span": [
+      "2009-01-01 00:00:00",
+      "2017-01-01 00:00:00"
+    ],
+    "train_years": "2009-2013",
+    "val_years": "2014-2015",
+    "test_years": "2016"
+  },
+  "horizon_hours": 24,
+  "persistence": {
+    "mae": 2.455,
+    "per_horizon_mae": {
+      "h1": 2.453,
+      "h6": 2.457,
+      "h12": 2.457,
+      "h24": 2.456
+    }
+  },
+  "moving_average_3h": {
+    "mae": 3.25,
+    "per_horizon_mae": {
+      "h1": 1.199,
+      "h6": 3.407,
+      "h12": 4.3,
+      "h24": 2.55
+    }
+  },
+  "climatology": {
+    "mae": 5.283,
+    "per_horizon_mae": {
+      "h1": 6.47,
+      "h6": 4.088,
+      "h12": 4.094,
+      "h24": 4.106
+    }
+  },
+  "cnn": {
+    "mae": 1.724,
+    "per_horizon_mae": {
+      "h1": 0.917,
+      "h6": 1.457,
+      "h12": 1.823,
+      "h24": 2.186
+    },
+    "params": 171704,
+    "channels": 96,
+    "epochs": 9,
+    "best_epoch": 8,
+    "val_mae": 1.875,
+    "seconds": 89.6
+  },
+  "improvement_vs_persistence_pct": 29.8,
+  "improvement_vs_moving_average_pct": 47.0,
+  "improvement_vs_climatology_pct": 67.4,
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.26008,
+      "val_mae": 2.284
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.11051,
+      "val_mae": 2.117
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.09851,
+      "val_mae": 1.993
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.09248,
+      "val_mae": 2.007
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.0882,
+      "val_mae": 1.918
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.08289,
+      "val_mae": 1.912
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.07967,
+      "val_mae": 1.908
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.07682,
+      "val_mae": 1.875
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.07821,
+      "val_mae": 1.875
+    }
+  ]
+}
